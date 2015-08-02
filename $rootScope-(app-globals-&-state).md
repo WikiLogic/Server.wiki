@@ -1,4 +1,4 @@
-We are using `$rootScope` to hold state info:
+We are using `$rootScope` to hold information about the current state.  This is what it looks like:
 
 ```
 $rootScope {
@@ -32,3 +32,6 @@ $rootScope {
     }
 }
 ```
+
+`$rootScope.user` holds the user object...
+`$rootScope.focus` holds whatever claim / draftClaim the user is looking at in detail or editing.
