@@ -2,4 +2,10 @@ Welcome to the WikiLogic Wiki!  This is for Devs / anyone interested in the tech
 
 ---
 
-##WL Architecture
+##WL Architecture  
+
+An Express.js app running on the server side handles all incoming requests.  
+ - Root, it serves an Angular.js app - the 'Explorer'
+ - /login, it serves a login form (this may be incorporated in the 'Explorer')
+ - /signup, it serve a sing up for (again, this may be incorporated into the 'Explorer')
+...
