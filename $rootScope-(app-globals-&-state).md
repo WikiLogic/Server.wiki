@@ -2,6 +2,10 @@ We are using `$rootScope` to hold information about the current state.  This is 
 
 ```
 $rootScope {
+    state : {
+        search : 'string',
+        
+    },
     user : {
         <the current user object>
     },
