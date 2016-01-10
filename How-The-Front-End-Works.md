@@ -42,4 +42,6 @@ $rootScope {
 
 ---
 
-Controllers and services... (single flow?)
+Controllers and services... (single flow?).
+
+The bulk of the work happens in the services. The controllers mainly bind buttons to the correct function within the relevant service.
