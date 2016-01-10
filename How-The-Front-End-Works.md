@@ -39,3 +39,7 @@ $rootScope {
 
 `$rootScope.user` holds the user object...
 `$rootScope.focus` holds whatever claim / draftClaim the user is looking at in detail or editing.
+
+---
+
+Controllers and services... (single flow?)
