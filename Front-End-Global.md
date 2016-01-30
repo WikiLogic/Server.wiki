@@ -21,7 +21,7 @@ $rootScope {
             status: boolean, //the status of this argument group
             reasons: [{
                 reasonMeta: {
-                    claimType: string //'draft', 'claim', ... 'axiom' ?
+                    draft: boolean
                 },
                 claimObjectRefrence: {claim object}
             }]
