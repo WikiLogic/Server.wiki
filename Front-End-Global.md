@@ -28,6 +28,7 @@ $rootScope {
                         'Claim': it's a link to a published claim, but the link isn't saved
                         'Draft': it's a link to an existing draft, but the link isn't saved
                         'Saved': All good! You may proceed with the BIG SAVE :D
+                        'Deleted' : Need to implement this
                 },
                 claimObjectRefrence: {claim object}
             }]
