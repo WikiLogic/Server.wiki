@@ -22,7 +22,12 @@ $rootScope {
             reasons: [{
                 reasonMeta: {
                     draft: boolean,
-                    state: 'imported' / 'new' / 'saved' //what state is this new reason
+                    state: string //used to check over reasons before saving, so we know what needs to be done
+                        'Default': there is nothing there - TODO, change to 'Empty'
+                        'New': this reason needs to be saved as a new draft
+                        'Claim': it's a link to a published claim, but the link isn't saved
+                        'Draft': it's a link to an existing draft, but the link isn't saved
+                        'Saved': All good! You may proceed with the BIG SAVE :D
                 },
                 claimObjectRefrence: {claim object}
             }]
