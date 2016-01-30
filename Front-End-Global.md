@@ -21,7 +21,8 @@ $rootScope {
             status: boolean, //the status of this argument group
             reasons: [{
                 reasonMeta: {
-                    draft: boolean
+                    draft: boolean,
+                    state: 'imported' / 'new' / 'saved' //what state is this new reason
                 },
                 claimObjectRefrence: {claim object}
             }]
