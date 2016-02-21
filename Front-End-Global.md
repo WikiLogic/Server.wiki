@@ -4,6 +4,7 @@ We are using `$rootScope` to hold information about the current state.  This is 
 $rootScope {
     user : {
         meta : {
+            gravatar: 'string', //url
             unPublished : [],
             published : [],
             trashed : []
