@@ -43,7 +43,10 @@ $rootScope {
         order: 'the order',
         selectedResult: {}
     },
-    theFocusLocation: {
+    inFocus: { //the claim that's currently in focus
+        // claim object with populated reasons
+    },
+    theFocusLocation: { //don't use here - move this into currentDraft and/or inFocus
         type : "side|group|reason|word",
         side: "supporting|opposing",
         group: "Index",
