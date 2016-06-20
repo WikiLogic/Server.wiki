@@ -9,7 +9,15 @@ Requirements:
 7. Be relatively small (we don't need the usual formatting)
 
 [Trumbowyg](https://github.com/Alex-D/Trumbowyg)
+5. Yes!
 
-[Quill](https://github.com/quilljs/quill)
+[Quill 1.0](http://beta.quilljs.com/)
 
-Build our own.
+Build our own with [parchment](https://github.com/quilljs/parchment)
+
+Build out own from scratch.
+
+---
+
+[Quill 0.2](https://github.com/quilljs/quill)
+Fails on 3 as described [here](http://quilljs.com/blog/the-road-to-1-0/).
