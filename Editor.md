@@ -16,6 +16,8 @@ Requirements:
 Build our own with [parchment](https://github.com/quilljs/parchment)
 
 Build out own from scratch.
+ - mono space for ease! Array of chars. Set start/end points to which spans will apply classes for syntax, also overlay for highlights & tags.
+ - will have to build our own cursor, catch text input, allow pasting of potentially horridly formatted text.
 
 ---
 
